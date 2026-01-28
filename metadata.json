@@ -1,0 +1,5 @@
+{
+  "name": "Novelpia Prompt Maker",
+  "description": "웹소설 텍스트를 분석하여 AI 챗봇용 페르소나 및 서사 데이터를 구축하는 도구입니다.",
+  "requestFramePermissions": []
+}
